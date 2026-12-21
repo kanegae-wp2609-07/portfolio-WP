@@ -47,7 +47,7 @@
           <p class="heading-text">Portfolio</p>
         </div>
         <p class="sub-text">シンプルでわかりやすい
-          <br>webサイトを作ります
+          <br>Webサイトを作ります
         </p>
       </div>
     </section>
