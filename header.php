@@ -25,7 +25,7 @@
     <nav id="drawer" class="drawer main-text">
       <ul>
         <li><a href="<?php echo esc_url(home_url('/')); ?>">HOME</a></li>
-        <li><a href="<?php echo esc_url(home_url('/')); ?>works/<?php if(is_single(''))echo ' class="current"'; ?>">Works</a></li>
+        <li><a href="<?php echo esc_url(home_url('/')); ?>works/"<?php if(is_single() ||is_home())echo ' class="current"'; ?>>Works</a></li>
         <li><a href="<?php echo esc_url(home_url('/')); ?>about/">About</a></li>
         <li><a href="<?php echo esc_url(home_url('/')); ?>contact/"<?php if(is_page('contact'))echo ' class="current"'; ?>>Contact</a></li>
       </ul>

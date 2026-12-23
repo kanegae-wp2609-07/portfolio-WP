@@ -1,4 +1,10 @@
 @charset "UTF-8";
+/*
+Theme Name: 山田花子Portfolio
+Description: ポートフォリオ
+Version: 1.0
+Author: Kanegae
+*/
 
 /* 共通
 ============================ */
@@ -453,6 +459,7 @@ form>p {
   margin-bottom: 40px;
 }
 
+.privacy-send,
 .send-btn {
   text-align: center;
 }
@@ -467,6 +474,7 @@ form>p {
 ============================ */
 .privacy-wrapper {
   margin: 40px auto;
+  max-width: 800px;
 }
 
 .privacy-wrapper>* {
@@ -478,15 +486,17 @@ form>p {
   font-size: 1.25rem;
 }
 
+.privacy-wrapper a,
+.privacy-send a,
+.letter-404 a {
+  text-decoration: underline;
+}
+
 /* 404
 ============================ */
 .letter-404 {
   margin: 40px auto;
   line-height: 2.4;
-}
-
-.letter-404 a {
-  text-decoration: underline;
 }
 
 
@@ -589,14 +599,9 @@ form>p {
     max-width: 720px;
   }
 
-  /* プライバシーポリシー
+  /* プライバシーポリシー　404
   ---------------------------- */
-  .privacy-wrapper {
-    margin: 32px auto;
-  }
-
-  /* 404
-  ---------------------------- */
+  .privacy-wrapper,
   .letter-404 {
     margin: 32px auto;
   }

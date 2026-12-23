@@ -9,6 +9,7 @@
         </div>
       </div>
       <div class="inner-wrap">
+        <?php if(have_posts()): ?>
         <ul class="works-list">
           <li>
             <a href="works-detail.html" data-title="作品名" data-img="images/tentative.jpg" data-desc="説明文">
@@ -47,6 +48,7 @@
             </a>
           </li>
         </ul>
+        <?php endif; ?>
       </div>
     </section>
 
