@@ -1,12 +1,12 @@
-<!-- 自作のJS読み込み -->
 <?php
+// フッター
 function my_scripts()
 {
     wp_enqueue_script('main-script', get_stylesheet_directory_uri() . '/js/script.js', array(), '1.0.0', true);
 }
 add_action('wp_enqueue_scripts', 'my_scripts');
 
-// 管理画面　アイキャッチ画像の設定領域
+// アイキャッチ画像 → 作品詳細画像
 function theme_setup(){
     add_theme_support('post-thumbnails');
 }

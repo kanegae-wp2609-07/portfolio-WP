@@ -14,7 +14,7 @@
   <?php wp_head(); ?>
 </head>
 
-<body>
+<body id="top">
   <header class="header">
     <div class="inner-wrap">
       <button id="menu-btn" class="menu-btn hover-btn" type="button" aria-label="メニュー開閉">
@@ -25,9 +25,9 @@
     <nav id="drawer" class="drawer main-text">
       <ul>
         <li><a href="<?php echo esc_url(home_url('/')); ?>">HOME</a></li>
-        <li><a href="<?php echo esc_url(home_url('/')); ?>works/"<?php if(is_single() ||is_home())echo ' class="current"'; ?>>Works</a></li>
+        <li><a href="<?php echo esc_url(home_url('/')); ?>works/">Works</a></li>
         <li><a href="<?php echo esc_url(home_url('/')); ?>about/">About</a></li>
-        <li><a href="<?php echo esc_url(home_url('/')); ?>contact/"<?php if(is_page('contact'))echo ' class="current"'; ?>>Contact</a></li>
+        <li><a href="<?php echo esc_url(home_url('/')); ?>contact/">Contact</a></li>
       </ul>
       <p id="menu-close" class="menu-close hover-btn">
         <img class="btn-head" src="<?php echo get_stylesheet_directory_uri(); ?>/images/close.svg" alt="メニューを閉じる">

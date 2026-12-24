@@ -11,7 +11,7 @@
             <?php if (is_page('privacy')): ?>
               <h2 data-title="Privacy Policy" class="heading-text heading-copy"><?php the_title(); ?></h2>
             <?php else: ?>
-              <h2 data-title="<?php echo ucwords($post->pst_name); ?>" class="heading-text heading-copy"><?php the_title(); ?></h2>
+              <h2 data-title="<?php echo ucwords($post->post_name); ?>" class="heading-text heading-copy"><?php the_title(); ?></h2>
             <?php endif; ?>
           </div>
         </div>

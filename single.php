@@ -29,7 +29,7 @@
               <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/tentative.jpg" alt="">
             <?php endif ?>
             <p class="main-text">
-              <?php echo esc_html(SCF::get('work-title')); ?>
+              <?php the_title(); ?>
             </p>
           </div>
           <ul>

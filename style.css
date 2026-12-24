@@ -426,7 +426,6 @@ img {
 .contact-lead {
   width: 92%;
   max-width: 720px;
-  margin: 80px auto 0;
 }
 
 form {
@@ -465,9 +464,18 @@ form>p {
 }
 
 .submit-btn {
-  background: none;
-  border: none;
+  width: 160px;
+  height: 48px;
   padding: 0;
+  border: 0;
+  font-size: 0;
+  cursor: pointer;
+  background: url("images/send.svg") center / contain no-repeat;
+}
+
+.submit-btn:hover,
+.submit-btn:focus-visible {
+  background-image: url("images/send-change.svg");
 }
 
 /* プライバシーポリシー

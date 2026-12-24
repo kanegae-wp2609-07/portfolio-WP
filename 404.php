@@ -3,7 +3,7 @@
   <main>
     <section>
       <div class="head">
-        <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/contact-head2.jpg" alt="">
+        <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/contact-head.jpg" alt="">
         <div class="inner-wrap">
           <h2 class="heading-text heading-copy">ページが見つかりません</h2>
         </div>
@@ -14,7 +14,6 @@
           直接アドレスを入力された場合は、アドレスが正しく入力されているかもう一度ご確認下さい。</p>
         <p>ブラウザの再読込みを行ってもこのページが表示される場合は、<a href="<?php echo esc_url(home_url('/')) ?>">トップページ</a>から目的のページをお探しください。
         </p>
-
       </div>
     </section>
 
