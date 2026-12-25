@@ -5,12 +5,7 @@
     <?php if (have_posts()): ?>
       <?php while (have_posts()): the_post(); ?>
 
-        <div class="head">
-          <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/works-detail-head2.jpg" alt="">
-          <div class="inner-wrap">
-            <h2 class="heading-text heading-copy">作品詳細</h2>
-          </div>
-        </div>
+        <?php get_template_part('parts','heads',['title'=>'作品詳細',]); ?>
 
         <div class="inner-wrap">
           <p class="return-btn">

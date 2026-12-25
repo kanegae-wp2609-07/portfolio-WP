@@ -5,16 +5,21 @@
     <?php if (have_posts()): ?>
       <?php while (have_posts()): the_post(); ?>
 
-        <div class="head">
-          <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/contact-head2.jpg" alt="">
-          <div class="inner-wrap">
-            <?php if (is_page('privacy')): ?>
-              <h2 data-title="Privacy Policy" class="heading-text heading-copy"><?php the_title(); ?></h2>
-            <?php else: ?>
-              <h2 data-title="<?php echo ucwords($post->post_name); ?>" class="heading-text heading-copy"><?php the_title(); ?></h2>
-            <?php endif; ?>
-          </div>
-        </div>
+        <?php
+        $is_privacy = is_page('privacy');
+
+        $data_title = $is_privacy
+          ? 'Privacy Policy'
+          : ucwords(get_post_field('post_name', get_the_ID()));
+
+        $head_img = SCF::get('head-img', get_the_ID());
+
+        get_template_part('parts', 'heads', [
+          'title' => get_the_title(),
+          'data_title' => $data_title,
+          'image' => $head_img,
+          'image_url' => '',
+        ]); ?>
 
         <div class="inner-wrap">
           <?php if (is_page('privacy')): ?>

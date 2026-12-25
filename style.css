@@ -431,7 +431,7 @@ img {
 form {
   width: 92%;
   max-width: 720px;
-  padding: 80px 0;
+  padding: 40px 0;
   margin: 0 auto;
 }
 
@@ -455,7 +455,7 @@ textarea {
 }
 
 form>p {
-  margin-bottom: 40px;
+  margin-bottom: 48px;
 }
 
 .privacy-send,
@@ -498,6 +498,13 @@ form>p {
 .privacy-send a,
 .letter-404 a {
   text-decoration: underline;
+}
+
+.privacy-wrapper a:hover,
+.privacy-send a:hover,
+.letter-404 a:hover {
+  color: var(--color-accent);
+  text-decoration: underline solid var(--color-accent) 2px;
 }
 
 /* 404

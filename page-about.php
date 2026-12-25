@@ -5,12 +5,7 @@
     <?php if (have_posts()): ?>
       <?php while (have_posts()): the_post(); ?>
 
-        <div class="head">
-          <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/about-head.jpg" alt="">
-          <div class="inner-wrap">
-            <h2 class="heading-text heading-copy">About</h2>
-          </div>
-        </div>
+        <?php get_template_part('parts','heads',['title'=>'About',]); ?>
 
         <div class="inner-wrap about-list">
           <div class="portrait">
@@ -42,8 +37,8 @@
               <div class="letter-area">
                 <?php $certification = SCF::get('certification-group'); ?>
                 <?php foreach ($certification as $fields): ?>
-                  <p><?php echo $fields['about-ym']; ?></p>
-                  <p><?php echo $fields['about-certification']; ?></p>
+                  <p><?php echo esc_html($fields['about-ym'] ?? ''); ?></p>
+                  <p><?php echo esc_html($fields['about-certification'] ?? ''); ?></p>
                 <?php endforeach; ?>
               </div>
             </li>
